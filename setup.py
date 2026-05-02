@@ -13,8 +13,8 @@ with open("requirements.txt", "r", encoding="utf-8") as fh:
 setup(
     name="qa-framework",
     version="1.0.0",
-    author="QA Team",
-    author_email="qa@company.com",
+    author="Diogo",
+    author_email="diogo@example.com",
     description="Framework completo de Quality Assurance para testes automatizados",
     long_description=long_description,
     long_description_content_type="text/markdown",

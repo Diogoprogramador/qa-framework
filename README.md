@@ -413,7 +413,7 @@ MIT License - veja o arquivo LICENSE para detalhes.
 
 ## Autor
 
-QA Team - qa@company.com
+Diogo
 
 ## Changelog
 
