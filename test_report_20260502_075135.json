@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-05-02T07:51:35.472413",
+  "summary": {
+    "total": 5,
+    "passed": 2,
+    "failed": 3,
+    "error": 0,
+    "skipped": 0,
+    "success_rate": 40.0,
+    "total_duration": 0.0002300739288330078
+  },
+  "tests": [
+    {
+      "name": "math_test_1",
+      "status": "failed",
+      "duration": 5.340576171875e-05,
+      "message": "Math test failed: None é válido",
+      "error": "None é válido",
+      "traceback": null,
+      "metadata": {}
+    },
+    {
+      "name": "string_test_1",
+      "status": "passed",
+      "duration": 3.600120544433594e-05,
+      "message": "String tests passed successfully",
+      "error": null,
+      "traceback": null,
+      "metadata": {}
+    },
+    {
+      "name": "list_test_1",
+      "status": "passed",
+      "duration": 7.510185241699219e-05,
+      "message": "List tests passed successfully",
+      "error": null,
+      "traceback": null,
+      "metadata": {}
+    },
+    {
+      "name": "failing_test_1",
+      "status": "failed",
+      "duration": 2.1457672119140625e-05,
+      "message": "Intentional failure: Soma incorreta para demonstrar falha",
+      "error": "Soma incorreta para demonstrar falha",
+      "traceback": null,
+      "metadata": {}
+    },
+    {
+      "name": "math_test_2",
+      "status": "failed",
+      "duration": 4.410743713378906e-05,
+      "message": "Math test failed: None é válido",
+      "error": "None é válido",
+      "traceback": null,
+      "metadata": {}
+    }
+  ]
+}
